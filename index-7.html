@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dra. Thays Chalegre | Dentista em Olinda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose">✕</button>
+    <a href="#sobre" onclick="closeMobile()">Sobre</a>
+    <a href="#formacao" onclick="closeMobile()">Formação</a>
+    <a href="#especialidades" onclick="closeMobile()">Especialidades</a>
+    <a href="#depoimentos" onclick="closeMobile()">Depoimentos</a>
+    <a href="#contato" onclick="closeMobile()">Contato</a>
+  </div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="#" class="nav-logo">Dra. Thays <span>Chalegre</span></a>
+    <ul class="nav-links">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#formacao">Formação</a></li>
+      <li><a href="#especialidades">Especialidades</a></li>
+      <li><a href="#depoimentos">Depoimentos</a></li>
+      <li><a href="#contato">Localização</a></li>
+      <li><a href="https://wa.me/5581996875719" target="_blank" class="nav-cta">Agendar ✦</a></li>
+    </ul>
+    <button class="hamburger" id="menuBtn" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg"></div>
+    <div class="hero-ornament"></div>
+    <div class="hero-ornament-2"></div>
+
+    <div class="hero-text">
+      <div class="hero-eyebrow">CRO/PE 10875 · Olinda, PE</div>
+      <h1 class="hero-title">
+        Dra. Thays<br>
+        <em>Chalegre</em>
+      </h1>
+      <p class="hero-subtitle">Cirurgiã-Dentista · Endodontia & Ortodontia</p>
+      <p class="hero-desc">
+        Quase 10 anos transformando sorrisos com carinho, técnica e um atendimento verdadeiramente humanizado. Porque cuidar de pessoas vai muito além de cuidar dos dentes.
+      </p>
+      <div class="hero-actions">
+        <a href="https://wa.me/5581996875719" target="_blank" class="btn-primary">
+          <span>📱</span> Agendar Consulta
+        </a>
+        <a href="#sobre" class="btn-secondary">
+          Conhecer mais →
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <div class="hero-image-frame">
+        <img
+          src="images/thays.jpg"
+          alt="Dra. Thays Chalegre"
+          class="hero-photo"
+        />
+        <div class="hero-badge">
+          <div class="hero-badge-num">10</div>
+          <div class="hero-badge-text">anos de<br>experiência</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <span>Rolar</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <div class="sobre-wrapper" id="sobre">
+    <div class="sobre reveal">
+      <div class="sobre-text">
+        <div class="section-label">Sobre mim</div>
+        <h2 class="section-title">Uma dentista <em>apaixonada</em> pelo que faz</h2>
+        <p>
+          Me chamo Thays Chalegre e estou há quase 10 anos cuidando de pessoas e sorrisos. Formada pela UFPE desde 2015, me dedico a oferecer um atendimento que une técnica de excelência com um olhar humano e acolhedor.
+        </p>
+        <p>
+          Sou especialista em Endodontia e pós-graduanda em Ortodontia, com aperfeiçoamentos que me permitem oferecer um atendimento completo: do tratamento de canal ao alinhamento dos dentes, passando pela odontopediatria.
+        </p>
+        <p>
+          Para mim, a odontologia não se resume a dentes — ela transforma vidas, resgata autoestima e devolve sorrisos que as pessoas muitas vezes desistiram de ter.
+        </p>
+        <a href="https://wa.me/5581996875719" target="_blank" class="btn-primary" style="margin-top:16px; display:inline-flex;">
+          Quero meu sorriso dos sonhos →
+        </a>
+      </div>
+      <div class="sobre-visual">
+        <div class="sobre-card">
+          <p class="sobre-quote">
+            "Pra você me conhecer um pouco mais e saber que quero, tanto quanto você, chegar no seu sorriso dos sonhos!"
+          </p>
+          <div class="sobre-cro">
+            <strong>Dra. Thays Chalegre</strong><br>
+            Cirurgiã-Dentista · <strong>CRO/PE 10875</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FORMAÇÃO -->
+  <div class="formacao-wrapper reveal" id="formacao">
+    <div class="formacao-inner">
+      <div class="section-label">Formação Profissional</div>
+      <h2 class="section-title" style="color:white;">Qualificação e <em style="color:var(--gold-light)">dedicação</em><br>em cada detalhe</h2>
+      <div class="formacao-grid">
+        <div class="formacao-card">
+          <div class="formacao-icon">🎓</div>
+          <h3>Graduação em Odontologia</h3>
+          <p>Universidade Federal de Pernambuco · UFPE · 2015</p>
+        </div>
+        <div class="formacao-card">
+          <div class="formacao-icon">🦷</div>
+          <h3>Especialização em Endodontia</h3>
+          <p>Especialista em tratamento de canal e saúde endodôntica</p>
+        </div>
+        <div class="formacao-card">
+          <div class="formacao-icon">📐</div>
+          <h3>Pós-graduanda em Ortodontia</h3>
+          <p>Especializando-se no alinhamento e correção dental</p>
+        </div>
+        <div class="formacao-card">
+          <div class="formacao-icon">⭐</div>
+          <h3>Aperfeiçoamento em Ortodontia</h3>
+          <p>Formação complementar em técnicas ortodônticas avançadas</p>
+        </div>
+        <div class="formacao-card">
+          <div class="formacao-icon">👶</div>
+          <h3>Aperfeiçoamento em Odontopediatria</h3>
+          <p>Atendimento especializado para crianças e adolescentes</p>
+        </div>
+        <div class="formacao-card">
+          <div class="formacao-icon">✦</div>
+          <h3>Quase 10 Anos de Clínica</h3>
+          <p>Experiência prática com centenas de casos transformados</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ESPECIALIDADES -->
+  <div class="especialidades-wrapper" id="especialidades">
+    <div class="espec-inner reveal">
+      <div class="section-label">Especialidades</div>
+      <h2 class="section-title">O que posso <em>fazer</em><br>pelo seu sorriso</h2>
+      <div class="espec-grid">
+        <div class="espec-card">
+          <div class="espec-num">01</div>
+          <div class="espec-line"></div>
+          <h3>Endodontia</h3>
+          <p>Tratamento de canal realizado com tecnologia e precisão, preservando o dente natural e eliminando a dor. Especialidade que permite salvar dentes que seriam perdidos.</p>
+        </div>
+        <div class="espec-card">
+          <div class="espec-num">02</div>
+          <div class="espec-line"></div>
+          <h3>Ortodontia</h3>
+          <p>Aparelho fixo e técnicas modernas de alinhamento dental para corrigir a mordida e modelar novos sorrisos. Tratamento personalizado para cada paciente.</p>
+        </div>
+        <div class="espec-card">
+          <div class="espec-num">03</div>
+          <div class="espec-line"></div>
+          <h3>Clareamento Dental</h3>
+          <p>Procedimento seguro que transforma a cor dos dentes, trazendo brilho e confiança. Nunca mais esconda o seu sorriso!</p>
+        </div>
+        <div class="espec-card">
+          <div class="espec-num">04</div>
+          <div class="espec-line"></div>
+          <h3>Odontopediatria</h3>
+          <p>Cuidado com os dentes de bebês, crianças e adolescentes em um ambiente acolhedor, transformando a experiência odontológica em algo positivo desde cedo.</p>
+        </div>
+        <div class="espec-card">
+          <div class="espec-num">05</div>
+          <div class="espec-line"></div>
+          <h3>Tratamento Ortopédico</h3>
+          <p>Correção de mordidas cruzadas e problemas funcionais. Resultados visíveis que mudam o desenvolvimento e a qualidade de vida dos pacientes.</p>
+        </div>
+        <div class="espec-card">
+          <div class="espec-num">06</div>
+          <div class="espec-line"></div>
+          <h3>Odontologia Geral</h3>
+          <p>Consultas de rotina, restaurações, prevenção e diagnóstico completo. Cuidado integral da saúde bucal para toda a família.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DIFERENCIAIS -->
+  <div class="diferenciais-wrapper">
+    <div class="dif-inner reveal">
+      <div style="text-align:center;">
+        <div class="section-label" style="justify-content:center;">Por que escolher</div>
+        <h2 class="section-title" style="text-align:center;">O que torna o <em>atendimento</em><br>diferente</h2>
+      </div>
+      <div class="dif-grid">
+        <div class="dif-item">
+          <div class="dif-icon-wrap"><span class="dif-icon">🤝</span></div>
+          <h3>Atendimento Humanizado</h3>
+          <p>Cada paciente é tratado com atenção individual. A Thays conquista a confiança até das crianças mais receosas.</p>
+        </div>
+        <div class="dif-item">
+          <div class="dif-icon-wrap"><span class="dif-icon">🛋️</span></div>
+          <h3>Consultório Acolhedor</h3>
+          <p>Ambiente confortável, pensado para que você relaxe e se sinta à vontade durante toda a consulta.</p>
+        </div>
+        <div class="dif-item">
+          <div class="dif-icon-wrap"><span class="dif-icon">📋</span></div>
+          <h3>Transparência Total</h3>
+          <p>Ela explica tudo passo a passo, para você saber exatamente o que esperar em cada etapa do tratamento.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DEPOIMENTOS -->
+  <div class="depoimentos-wrapper" id="depoimentos">
+    <div class="dep-inner reveal">
+      <div class="section-label">Depoimentos</div>
+      <h2 class="section-title">O que dizem os <em>pacientes</em></h2>
+      <div class="dep-grid">
+        <div class="dep-card">
+          <div class="dep-stars">★★★★★</div>
+          <p class="dep-text">"Thays conquistou a confiança do meu filho com seu atendimento humanizado. Ele que tinha medo de dentista, agora pede para ir!"</p>
+          <div class="dep-author">
+            <div class="dep-avatar">👩</div>
+            <div>
+              <div class="dep-name">Mãe de Paciente</div>
+              <div class="dep-source">Google Maps · Verificado</div>
+            </div>
+          </div>
+          <span class="dep-badge">Google</span>
+        </div>
+        <div class="dep-card">
+          <div class="dep-stars">★★★★★</div>
+          <p class="dep-text">"O consultório é bem aconchegante e confortável, o que me ajudou a relaxar. Saí de lá muito satisfeita com o resultado!"</p>
+          <div class="dep-author">
+            <div class="dep-avatar">👩</div>
+            <div>
+              <div class="dep-name">Paciente</div>
+              <div class="dep-source">Google Maps · Verificado</div>
+            </div>
+          </div>
+          <span class="dep-badge">Google</span>
+        </div>
+        <div class="dep-card">
+          <div class="dep-stars">★★★★★</div>
+          <p class="dep-text">"Ela explica tudo passo a passo, então você sabe exatamente o que esperar. Me sentei na cadeira sem ansiedade pela primeira vez!"</p>
+          <div class="dep-author">
+            <div class="dep-avatar">🧑</div>
+            <div>
+              <div class="dep-name">Paciente</div>
+              <div class="dep-source">Google Maps · Verificado</div>
+            </div>
+          </div>
+          <span class="dep-badge">Google</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- LOCALIZAÇÃO -->
+  <div class="local-wrapper" id="contato">
+    <div class="local-inner reveal">
+      <div>
+        <div class="section-label">Localização & Contato</div>
+        <h2 class="section-title">Venha nos <em>visitar</em></h2>
+        <div class="local-detail">
+          <div class="local-icon">📍</div>
+          <div class="local-detail-text">
+            <strong>Endereço</strong>
+            <p>R. da Boa Hora, 123 - Varadouro<br>Olinda - PE, CEP 53020-110</p>
+          </div>
+        </div>
+        <div class="local-detail">
+          <div class="local-icon">📞</div>
+          <div class="local-detail-text">
+            <strong>Telefone & WhatsApp</strong>
+            <p>(81) 99687-5719</p>
+          </div>
+        </div>
+        <div class="local-detail">
+          <div class="local-icon">🕘</div>
+          <div class="local-detail-text">
+            <strong>Horário de Atendimento</strong>
+            <p>Segunda a Sexta: 09h às 18h<br>Sábado: Mediante agendamento</p>
+          </div>
+        </div>
+        <div class="local-detail">
+          <div class="local-icon">📱</div>
+          <div class="local-detail-text">
+            <strong>Redes Sociais</strong>
+            <p>@drathays_chalegre<br>
+            <a href="https://instagram.com/drathays_chalegre" target="_blank" style="color:var(--rose);text-decoration:none;">instagram.com/drathays_chalegre</a></p>
+          </div>
+        </div>
+        <div style="margin-top:30px; display:flex; gap:14px; flex-wrap:wrap;">
+          <a href="https://wa.me/5581996875719" target="_blank" class="btn-primary">💬 WhatsApp</a>
+          <a href="https://instagram.com/drathays_chalegre" target="_blank" class="btn-secondary">📷 Instagram</a>
+        </div>
+      </div>
+      <div class="local-map-frame">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3950.3!2d-34.8538!3d-8.0088!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7ab18e5c2c3b3c3%3A0x0!2sR.%20da%20Boa%20Hora%2C%20123%20-%20Varadouro%2C%20Olinda%20-%20PE!5e0!3m2!1spt-BR!2sbr!4v1699999999999!5m2!1spt-BR!2sbr"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Localização Dra. Thays Chalegre"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA FINAL -->
+  <div class="cta-wrapper">
+    <div class="cta-inner reveal">
+      <p class="cta-eyebrow">Transforme seu sorriso</p>
+      <h2 class="cta-title">Pronta para o sorriso<br><em>dos seus sonhos?</em></h2>
+      <p class="cta-text">Agende agora sua consulta e dê o primeiro passo para transformar não só o seu sorriso, mas a sua vida. Estamos aqui para cuidar de você com toda atenção que você merece.</p>
+      <div class="cta-buttons">
+        <a href="https://wa.me/5581996875719" target="_blank" class="btn-white">💬 Agendar pelo WhatsApp</a>
+        <a href="https://instagram.com/drathays_chalegre" target="_blank" class="btn-outline-white">Ver no Instagram</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">Dra. Thays <span>Chalegre</span></div>
+        <p class="footer-bio">Cirurgiã-dentista em Olinda, apaixonada por transformar sorrisos, tratar a dor de dente e salvar os dentes que parecem sem solução.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#formacao">Formação</a></li>
+          <li><a href="#especialidades">Especialidades</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="https://wa.me/5581996875719">(81) 99687-5719</a></li>
+          <li><a href="https://instagram.com/drathays_chalegre">@drathays_chalegre</a></li>
+          <li><a href="#">R. da Boa Hora, 123 - Olinda/PE</a></li>
+          <li><a href="https://linktr.ee/Drathayschalegre" target="_blank">linktr.ee/Drathayschalegre</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2026 Dra. Thays Chalegre. Todos os direitos reservados.</span>
+      <span class="footer-cro">CRO/PE 10875</span>
+    </div>
+  </footer>
+
+  <!-- FLOATING SOCIAL BUTTONS -->
+  <div class="social-float">
+    <a href="https://wa.me/5581996875719" target="_blank" class="soc-btn soc-wa" title="WhatsApp">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.535 5.858L.057 23.737a.5.5 0 00.624.624l5.879-1.478A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.96 0-3.8-.528-5.385-1.449l-.385-.226-3.99 1.003 1.003-3.99-.226-.385A9.96 9.96 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+    </a>
+    <a href="https://instagram.com/drathays_chalegre" target="_blank" class="soc-btn soc-ig" title="Instagram">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
